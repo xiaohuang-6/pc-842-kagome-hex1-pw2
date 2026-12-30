@@ -1,0 +1,257 @@
+{
+  "passed": 50,
+  "total": 50,
+  "all_ok": true,
+  "tests": [
+    {
+      "name": "00_baseline_valid_accepted",
+      "ok": true,
+      "detail": "ok=True min_slack=3.889e-06"
+    },
+    {
+      "name": "flag_O_refused_verify_stdlib.py",
+      "ok": true,
+      "detail": "rc=2"
+    },
+    {
+      "name": "flag_PYOPT_refused_verify_stdlib.py",
+      "ok": true,
+      "detail": "rc=2"
+    },
+    {
+      "name": "flag_O_refused_audit_theory.py",
+      "ok": true,
+      "detail": "rc=2"
+    },
+    {
+      "name": "flag_PYOPT_refused_audit_theory.py",
+      "ok": true,
+      "detail": "rc=2"
+    },
+    {
+      "name": "bound_flipped",
+      "ok": true,
+      "detail": "raised ValueError: martini phase F has wrong sign for upper: F_num=-226629881806100776016616784000"
+    },
+    {
+      "name": "bound_invalid_str",
+      "ok": true,
+      "detail": "raised ValueError: invalid bound: exact"
+    },
+    {
+      "name": "N_zero",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "N_negative",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "N_float",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "UNIT_bool",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "UNIT_zero",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "UNIT_negative",
+      "ok": true,
+      "detail": "raised ValueError: N and UNIT must be positive integers"
+    },
+    {
+      "name": "p_zero",
+      "ok": true,
+      "detail": "raised ValueError: p=0.000000 out of open interval (0, 1)"
+    },
+    {
+      "name": "p_one",
+      "ok": true,
+      "detail": "raised ValueError: p=1.000000 out of open interval (0, 1)"
+    },
+    {
+      "name": "s_zero",
+      "ok": true,
+      "detail": "raised ValueError: s=0.000000 out of open interval (0, 1)"
+    },
+    {
+      "name": "p_off_grid",
+      "ok": true,
+      "detail": "raised ValueError: p=0.5242251 is not an exact integer multiple of 1/1000000"
+    },
+    {
+      "name": "s_wrong_F_sign",
+      "ok": true,
+      "detail": "raised ValueError: martini phase F has wrong sign for lower: F_num=90339573918784027998250000000000"
+    },
+    {
+      "name": "s_makes_D_nonpositive",
+      "ok": true,
+      "detail": "raised ValueError: martini phase F has wrong sign for lower: F_num=47022926935235297785374000000000"
+    },
+    {
+      "name": "p_pushed_far_past_threshold",
+      "ok": true,
+      "detail": "raised ValueError: martini phase F has wrong sign for lower: F_num=40694213059027802000000000000000"
+    },
+    {
+      "name": "missing_A_singleton",
+      "ok": true,
+      "detail": "raised ValueError: A singleton ((0,0,0),) missing from templates"
+    },
+    {
+      "name": "duplicate_template",
+      "ok": true,
+      "detail": "raised ValueError: duplicate template"
+    },
+    {
+      "name": "disconnected_template",
+      "ok": true,
+      "detail": "raised ValueError: disconnected template ((0, 0, 0), (4, -4, 0))"
+    },
+    {
+      "name": "non_canonical_template",
+      "ok": true,
+      "detail": "raised ValueError: non-canonical template ((0, 0, 0), (1, 0, 0))"
+    },
+    {
+      "name": "bad_site_color_sum2",
+      "ok": true,
+      "detail": "raised ValueError: invalid template site in ((1, 1, 0),)"
+    },
+    {
+      "name": "empty_template",
+      "ok": true,
+      "detail": "raised ValueError: invalid template site in ()"
+    },
+    {
+      "name": "bad_site_dim2",
+      "ok": true,
+      "detail": "raised ValueError: invalid template site in ((0, 0),)"
+    },
+    {
+      "name": "duplicate_row_key",
+      "ok": true,
+      "detail": "raised ValueError: duplicate row key (((0, 0, 0), (0, 0, 1)), ((1, 0, 0),), (0, 0, 1))"
+    },
+    {
+      "name": "row_wrong_arity",
+      "ok": true,
+      "detail": "raised ValueError: row must have 4 fields [parent, child, z, Y]"
+    },
+    {
+      "name": "row_float_multiplier",
+      "ok": true,
+      "detail": "raised ValueError: multiplier Y must be exact int, got <class 'float'>"
+    },
+    {
+      "name": "row_bool_multiplier",
+      "ok": true,
+      "detail": "raised ValueError: multiplier Y must be exact int, got <class 'bool'>"
+    },
+    {
+      "name": "row_unknown_parent",
+      "ok": true,
+      "detail": "raised ValueError: unknown template in row (((2, -2, 0),), ((1, 0, 0),))"
+    },
+    {
+      "name": "row_unknown_child",
+      "ok": true,
+      "detail": "raised ValueError: unknown template in row (((0, 0, 0), (0, 0, 1)), ((2, -2, 0),))"
+    },
+    {
+      "name": "row_impossible_1site_del",
+      "ok": true,
+      "detail": "raised ValueError: no 1-site deletion from ((0, 0, 0),) to ((1, 0, 0),)"
+    },
+    {
+      "name": "row_invalid_child_state",
+      "ok": true,
+      "detail": "raised ValueError: invalid child state (0, 0, 0) for ((1, 0, 0),)"
+    },
+    {
+      "name": "row_multiplier_zeroed_all",
+      "ok": true,
+      "detail": "returned ok=False n_fail=476405"
+    },
+    {
+      "name": "row_multiplier_negated_first",
+      "ok": true,
+      "detail": "returned ok=False n_fail=1"
+    },
+    {
+      "name": "row_truncated_empty",
+      "ok": true,
+      "detail": "returned ok=False n_fail=1"
+    },
+    {
+      "name": "multi_row_wrong_arity",
+      "ok": true,
+      "detail": "raised ValueError: multi_row must have 5 fields [parent, child, s_sites, z, Y]"
+    },
+    {
+      "name": "multi_row_empty_S",
+      "ok": true,
+      "detail": "raised ValueError: multi_row s_sites empty"
+    },
+    {
+      "name": "multi_row_S_not_subset",
+      "ok": true,
+      "detail": "raised ValueError: S_sites not subset of parent in multi_row"
+    },
+    {
+      "name": "multi_row_float_Y",
+      "ok": true,
+      "detail": "raised ValueError: multi_row Y must be exact int, got <class 'float'>"
+    },
+    {
+      "name": "pw_empty_segments",
+      "ok": true,
+      "detail": "raised ValueError: segments must be a non-empty list"
+    },
+    {
+      "name": "pw_gap_in_segments",
+      "ok": true,
+      "detail": "raised ValueError: segment 1 [2,3]/3 does not partition [0,1]"
+    },
+    {
+      "name": "pw_not_reaching_one",
+      "ok": true,
+      "detail": "raised ValueError: segments do not reach u = 1"
+    },
+    {
+      "name": "pw_mismatched_den",
+      "ok": true,
+      "detail": "raised ValueError: segment 1 has invalid integer endpoints or mismatched u_den"
+    },
+    {
+      "name": "planar_rejects_crossing_2_3_2_3",
+      "ok": true,
+      "detail": "rejected=True"
+    },
+    {
+      "name": "hex_outer_cyclic_order_len6",
+      "ok": true,
+      "detail": "cyc=(3, 5, 1, 2, 0, 4)"
+    },
+    {
+      "name": "dual_rule_agreement_dimer_to_A",
+      "ok": true,
+      "detail": "dual_ok=True"
+    },
+    {
+      "name": "cpp_rejects_bad_F_sign",
+      "ok": true,
+      "detail": "rc=1"
+    }
+  ]
+}

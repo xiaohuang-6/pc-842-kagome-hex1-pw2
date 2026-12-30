@@ -1,0 +1,101 @@
+{
+  "checked_by_calculation": true,
+  "checks": {
+    "T_sum_to_1": true,
+    "T_closed_form": true,
+    "S_sum_to_1": true,
+    "S_closed_form": true,
+    "martini_gen_sum_to_1": true,
+    "martini_gen_symmetry": true,
+    "martini_F_gen_exact": true,
+    "martini_F_tri_matches": true,
+    "D_equals_S1_minus_T1": true,
+    "e_equals_d_plus_T1_minus_S1": true,
+    "ghost_telescoping_k1_50": true,
+    "ghost_ineq_arb": true,
+    "tri_cubic_root_arb": true,
+    "dbh_exact_root_arb": true,
+    "tsallis_disproved_by_wyh2015": true,
+    "zg_eq6_matches_table1": true,
+    "wu_sjz_eq14_matches": true,
+    "history_strictly_nested": true,
+    "history_contains_sj2020": true,
+    "dbh_P0_matches_zg": true,
+    "dbh_P3_matches_zg": true,
+    "dbh_slope_matches_exact": true
+  },
+  "constants_80dps": {
+    "p_tri": "0.347296355333860697703433253539",
+    "p_hex": "0.652703644666139302296566746461",
+    "s_dbh": "0.807900764120284331283352039329",
+    "dbh_P0": "0.096528612541319070472",
+    "dbh_P3": "0.52731977326986848868",
+    "dbh_slope": "0.83885633838364549854",
+    "tsallis_1982_root": "0.5223720776322565860750548",
+    "ziff_gu_2009_eq6_root": "0.5244087652976903464485466",
+    "wu_1979_sjz_2020_eq14_root": "0.5244297175212747935468797",
+    "scullard_jacobsen_2020_est": "0.52440499916744820000"
+  },
+  "historical_bounds": [
+    {
+      "source": "Wierman 1988",
+      "lower": "0.4045",
+      "upper": "0.6180",
+      "width": "0.2135000000"
+    },
+    {
+      "source": "Wierman 1990",
+      "lower": "0.5182",
+      "upper": "0.5335",
+      "width": "0.01530000000"
+    },
+    {
+      "source": "Wierman 2003",
+      "lower": "0.5209",
+      "upper": "0.5291",
+      "width": "0.008200000000"
+    },
+    {
+      "source": "May & Wierman 2007",
+      "lower": "0.522197",
+      "upper": "0.526873",
+      "width": "0.004676000000"
+    },
+    {
+      "source": "Wierman, Yu & Huang 2015",
+      "lower": "0.522394",
+      "upper": "0.526750",
+      "width": "0.004356000000"
+    },
+    {
+      "source": "Wierman 2017",
+      "lower": "0.522551",
+      "upper": "0.526490",
+      "width": "0.003939000000"
+    },
+    {
+      "source": "Physics Commons #221",
+      "lower": "0.523680100",
+      "upper": "0.525533999",
+      "width": "0.001853899000"
+    },
+    {
+      "source": "Physics Commons #1058",
+      "lower": "0.524190",
+      "upper": "0.524790",
+      "width": "0.0006000000000"
+    },
+    {
+      "source": "Physics Commons #2304",
+      "lower": "0.524250",
+      "upper": "0.524592",
+      "width": "0.0003420000000"
+    },
+    {
+      "source": "Physics Commons #2409",
+      "lower": "0.52425005",
+      "upper": "0.52459190",
+      "width": "0.0003418500000"
+    }
+  ]
+}

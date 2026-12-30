@@ -1,0 +1,111 @@
+{
+  "problem": "PC-842",
+  "headline_grid": "0.524251 < p_c < 0.5245912",
+  "headline_arb80": "0.52425102 < p_c < 0.52459119",
+  "files": {
+    ".gitignore": {
+      "bytes": 61,
+      "sha256": "6bc368498ed66e5e63ab4b2b9cd08fb4a4e271441154e36110de0f86bdfef793"
+    },
+    "LICENSE": {
+      "bytes": 709,
+      "sha256": "7ecd8ce1d30b8aa26232f5c7c878cca53bc273547ce52f1678f955154746e64f"
+    },
+    "README.md": {
+      "bytes": 7258,
+      "sha256": "a22bae9df1e73023eaa35986a43a06f6f4012f78e1a3cf6b8a9f817efa42811c"
+    },
+    "certificates/lower.json.gz": {
+      "bytes": 2260411,
+      "sha256": "94b45c9fa5621edf4a12e7d18e7f60015a590b084a10279ae90a4a308d8adeb4"
+    },
+    "certificates/upper.json.gz": {
+      "bytes": 4534415,
+      "sha256": "482320ee1b876ca9bd69e0422908ba0bedfe7770797b3af2e23715b2c3c3e30d"
+    },
+    "log.md": {
+      "bytes": 4934,
+      "sha256": "6676cef0c5bac2dc70bafa3ccc41dfc94c5b0c4bb923bd998318523d03e0191d"
+    },
+    "proof_notes.md": {
+      "bytes": 21189,
+      "sha256": "11356f36af83b67cbaeb971995d4820cdb35ad7a84de01ed6f764232c140eb1e"
+    },
+    "results/audit_theory.json": {
+      "bytes": 2709,
+      "sha256": "cdd7dfe422aa8b0caad45ead97b0f783e55346576e7e4a44b3b93e0be9ec61d8"
+    },
+    "results/lower_arb80.json": {
+      "bytes": 557,
+      "sha256": "a202ece5ae4129a6bee625e0043df1e6fdd3039bc59fcca6eeb4272be0123867"
+    },
+    "results/lower_cpp17.json": {
+      "bytes": 241,
+      "sha256": "85b28ff757619270c02e331a76340cc9953c0b8c9ec87ffe776332b58279e932"
+    },
+    "results/lower_stdlib.json": {
+      "bytes": 652,
+      "sha256": "883efe7b33a14fddf5ad955dfd5cf464192f6ef8f2650554954cbc2aee748e59"
+    },
+    "results/tamper_results.json": {
+      "bytes": 7043,
+      "sha256": "31ea535ffd4ee068d5de4353c4720dbda06ed0106c9b0294a4e81438c06019a7"
+    },
+    "results/upper_arb80.json": {
+      "bytes": 444,
+      "sha256": "1c0faf9bfee2fba5401ee465cb246a9e0b380933faa2556e38e6710aeea702a9"
+    },
+    "results/upper_cpp17.json": {
+      "bytes": 469,
+      "sha256": "be19b98683a881faf04298b12d7116e4050520ad9ad2f1581aa1cf691961ce45"
+    },
+    "results/upper_stdlib.json": {
+      "bytes": 686,
+      "sha256": "952d1175253a5ed8fa6bb2a8b3100a28d2683ed0e77a3e7d3808a21e98527730"
+    },
+    "src/audit_theory.py": {
+      "bytes": 9550,
+      "sha256": "511ad0d733a32f5e9fe314d34c7fe703c6235065ae0d723a763542d574462a78"
+    },
+    "src/kagome_ops.py": {
+      "bytes": 12234,
+      "sha256": "311a25e625b208b001461b9e955985026179fadb03184b9e74a7e478b0613d8d"
+    },
+    "src/lbfgs_softmin.cpp": {
+      "bytes": 15472,
+      "sha256": "9933274bc5b4798673681cb3c3a4d94b35d8dabe18e7b56f7ce19308ecdab8f7"
+    },
+    "src/make_cert.py": {
+      "bytes": 4465,
+      "sha256": "11ae5f08caae1901ad31f265c9877fdcfdd73e495b8d7c8c13fba890aa814145"
+    },
+    "src/make_pw_cpp_export.py": {
+      "bytes": 2879,
+      "sha256": "c878a9bf7fe2fee9a7c4767d2b0fa48e64718b38c2732aee5d70d5ea1dd33810"
+    },
+    "src/solve_lp.py": {
+      "bytes": 9589,
+      "sha256": "29bc28f8fe01dd903f9ec1d14d37fe176b71394a119a4470b3dc5a0c1ed1174a"
+    },
+    "src/tamper_test.py": {
+      "bytes": 10257,
+      "sha256": "4010955c1914084d1c452180338353929e5a67a545603fe6ef0f85df15f777af"
+    },
+    "src/verify_arb.py": {
+      "bytes": 19366,
+      "sha256": "ea597d5dba0786f672eec4bb947f1933841ad2589fb7ac1c53a377f4f0d75d08"
+    },
+    "src/verify_exact.cpp": {
+      "bytes": 27331,
+      "sha256": "a35ed783d90f251872d9baeb270e04c4142c5512888b6d42202d2f8cd1550019"
+    },
+    "src/verify_stdlib.py": {
+      "bytes": 32180,
+      "sha256": "1436185171d0c01383eed10609f6fffd013db3c2a2ad349f42f8e78d20457d2d"
+    },
+    "trace/README.md": {
+      "bytes": 2438,
+      "sha256": "b86a6438632832917dd2b193163e1df60ecc73f59aaf92054dfe607b27e5c5f4"
+    }
+  }
+}

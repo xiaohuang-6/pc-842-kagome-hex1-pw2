@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.in.bin
+*.out.bin
+*.cpp.txt
+_tmp_*
