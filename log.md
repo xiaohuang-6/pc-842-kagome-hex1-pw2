@@ -1,6 +1,6 @@
 # Work log for PC-842
 
-All heavy compute and verification ran on NERSC Perlmutter CPU (`-A m5446 -C cpu`).
+All heavy compute and verification ran on Slurm CPU compute nodes.
 
 1. **Literature & prior-submission audit:** Audited PC-842 static page, records, and GitHub issues `#89`, `#221`, `#528`, `#2304`, and `#2409` (`#1058` was no longer reachable on GitHub; credited via PC-842 catalog and `#2304`). Downloaded and visually inspected rendered PNGs (via Ghostscript `gs`) of primary PDFs outside `repo/`: Bollobás & Riordan (2010, `arXiv:1001.4674`, Corollary 2.3 p. 15 and Fig. 2.7 p. 16), Scullard & Jacobsen (2020, `arXiv:1910.12376`, Tables I–III), Wierman, Yu & Huang (2015, `doi:10.37236/5117`, p. 2 table and Tsallis disproof), Ziff & Gu (2009, `arXiv:0812.0181`, Table I and Eqs. 6–9), Scullard, Jacobsen & Ziff (2020, `arXiv:2009.01913`, p. 6), Riordan & Walters (2007, `arXiv:math/0702232`, Table I p. 7), and Elisov (2026, `arXiv:2610.31190`).
 2. **Preliminary experiments & caught bugs:**

@@ -5,7 +5,7 @@ the certified kagome bond-percolation bounds and line-by-line proof notes in thi
 Raw Slurm job logs, downloaded reference PDFs, and intermediate binary iterates remain outside
 the public repository (zero redistributed PDFs, `.tex` sources, or unlicensed third-party code).
 
-Key Slurm runs (NERSC Perlmutter CPU, account `m5446`):
+Key Slurm runs (CPU compute nodes):
 - `64171749` (`pc842-exp1`, packed on `dbgPackB`/`64173461`, `RC=124` after `TEST 1` & `alpha=-0.5`): 12-template baseline reproduction (`0.5241973` / `0.5247764`) and piecewise-constant `y(u)` tests (`PW K=2`: `0.5241996` / `0.5247740`; `PW K=3`: `0.5242000` / `0.5247732`).
 - `64172014` (`pc842-exp2`, packed on `dbgPackB`/`64173461`, `RC=0`): exact state counts for `all6` (`471,488`, tree-planar `383,843`), `hex+1` (`2,459` x 2), `hex+2` (`6` shapes); C++17 `lbfgs_softmin` on `all6+hex+1` reached `+3.669796e-06` at `lower p = 0.524251` in `80s` (16 threads).
 - `64173941` (`pc842-exp3`, packed on `dbgPackD`/`64174599`, `RC=0`): exact counts for true `2-hex` (`10` sites, `8` ports, `14,329` states / `11,546` planar), `3-hex-floret` (`13` sites, `9` ports, `29,755` states / `20,104` planar), `7-site` `stab=3` trees `idx=27,47` (`58,638` states / `39,624` planar each); `all6` control stayed negative at `0.524251` (`-1.350e-05`) and `0.524591` (`-1.568e-05`).
